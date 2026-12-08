@@ -1,0 +1,10 @@
+{
+  "name": "Điểm Tin Việt Nam — Chính Trị & Xã Hội",
+  "short_name": "Điểm Tin VN",
+  "description": "Cập nhật tự động hằng ngày tin tức Chính trị, Xã hội, Pháp luật từ các cơ quan báo chí chính thống Việt Nam.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#b91c1c",
+  "lang": "vi"
+}

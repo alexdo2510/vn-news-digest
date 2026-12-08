@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Điểm Tin Việt Nam — Chính trị · Xã hội · Pháp luật</title>
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Frosted Minimalist Topbar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#" class="brand" aria-label="Điểm Tin Việt Nam">
+        <div class="brand-mark">
+          <span>VN</span>
+        </div>
+        <div class="brand-text">
+          <h1>Điểm Tin Việt Nam</h1>
+          <div class="brand-sub">Chính trị · Xã hội · Pháp luật</div>
+        </div>
+      </a>
+
+      <div class="topbar-status" aria-live="polite">
+        <span class="live-dot"></span>
+        <span id="updatedText">Đang tải bản tin...</span>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-subtle" id="audioBtn" title="Nghe đọc nhanh 5 tin nổi bật">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg>
+          <span class="btn-label" id="audioBtnText">Nghe tin</span>
+        </button>
+
+        <button class="btn btn-primary" id="notifyBtn" title="Cài đặt thông báo trình duyệt và Telegram">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+          <span class="btn-label">Thông báo</span>
+          <span class="notify-dot" id="notifyIndicator"></span>
+        </button>
+
+        <button class="btn btn-icon-only" id="themeBtn" aria-label="Đổi chế độ Sáng / Tối" title="Đổi giao diện Sáng / Tối">
+          <svg class="icon" id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Asymmetric Editorial Briefing Hero -->
+    <section class="hero-section" aria-label="Điểm tin nổi bật trong ngày">
+      <div class="hero-header">
+        <div class="hero-header-left">
+          <span class="eyebrow">BẢN TIN HÔM NAY</span>
+          <h2 class="hero-heading" id="briefingDate">Điểm tin nhanh hôm nay</h2>
+        </div>
+        <div class="hero-meta-pills">
+          <span class="meta-pill" id="sourceCountText">Đang tổng hợp...</span>
+          <span class="meta-pill meta-pill-live">
+            <span class="live-dot-sm"></span>
+            Cập nhật 06:30 &amp; 18:00
+          </span>
+        </div>
+      </div>
+
+      <p class="hero-overview" id="briefingOverview">
+        Đang tổng hợp tin mới nhất từ các cơ quan báo chí chính thống...
+      </p>
+
+      <div class="hero-grid" id="highlightList">
+        <!-- JS renders 1 Lead Feature + 4 Minimalist Numbered Briefs -->
+      </div>
+    </section>
+
+    <!-- Clean Control Bar -->
+    <section class="controls-bar" aria-label="Bộ lọc và tìm kiếm tin tức">
+      <div class="tabs-row">
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-cat="all" role="tab">Tất cả <span class="tab-count" id="count-all"></span></button>
+          <button class="tab" data-cat="chinh-tri" role="tab">Chính trị <span class="tab-count" id="count-chinh-tri"></span></button>
+          <button class="tab" data-cat="xa-hoi" role="tab">Xã hội <span class="tab-count" id="count-xa-hoi"></span></button>
+          <button class="tab" data-cat="phap-luat" role="tab">Pháp luật <span class="tab-count" id="count-phap-luat"></span></button>
+          <button class="tab" data-cat="saved" role="tab">Đã lưu <span class="tab-count" id="count-saved"></span></button>
+        </div>
+
+        <div class="view-toggle" aria-label="Chế độ hiển thị">
+          <button class="view-btn active" id="viewGridBtn" title="Dạng lưới thẻ">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          </button>
+          <button class="view-btn" id="viewListBtn" title="Dạng danh sách gọn">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input class="search-input" id="searchInput" type="search" placeholder="Tìm kiếm từ khóa (VD: Quốc hội, chuyển đổi số, Hà Nội...)" />
+        </div>
+
+        <div class="select-group">
+          <select class="select-box" id="sourceFilter" aria-label="Lọc theo tòa soạn">
+            <option value="all">Tất cả tòa soạn</option>
+          </select>
+          <select class="select-box" id="dateFilter" aria-label="Xem lại bản tin ngày trước">
+            <option value="">Bản tin mới nhất</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="result-bar">
+        <span id="resultCount">Đang tải...</span>
+        <button class="reset-btn hidden" id="resetFilterBtn">Xóa bộ lọc</button>
+      </div>
+    </section>
+
+    <!-- News Feed -->
+    <section class="news-grid" id="newsGrid"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>Điểm Tin Việt Nam</strong> — Tổng hợp tự động từ RSS công khai của Báo Chính phủ, Nhân Dân, TTXVN, VTV, VnExpress, Thanh Niên, Tuổi Trẻ, Dân trí, CAND.
+      </div>
+      <div class="footer-note">
+        Mọi bài viết đều trích dẫn nguồn đầy đủ và dẫn liên kết trực tiếp về báo gốc.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modern Notification Modal -->
+  <div class="modal-backdrop" id="notifyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <h2 id="modalTitle">Cài đặt Thông báo</h2>
+          <p class="modal-sub">Nhận điểm tin tự động mỗi ngày qua trình duyệt hoặc Telegram.</p>
+        </div>
+        <button class="btn btn-icon-only" id="closeModalBtn" aria-label="Đóng">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="modal-tabs">
+        <button class="modal-tab active" data-mtab="browser">Trình duyệt (Web)</button>
+        <button class="modal-tab" data-mtab="telegram">Telegram Bot 24/7</button>
+      </div>
+
+      <!-- Browser Notification Tab -->
+      <div class="modal-panel" id="panelBrowser">
+        <div class="setting-card">
+          <div class="setting-row">
+            <div>
+              <div class="setting-title">Nhắc đọc bản tin mỗi ngày</div>
+              <div class="setting-desc">Hiện thông báo đẩy trên máy khi đến khung giờ chọn</div>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="notifyToggle" />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="setting-divider"></div>
+
+          <div class="setting-row">
+            <div>
+              <div class="setting-title">Giờ gửi thông báo</div>
+              <div class="setting-desc">Khuyên dùng 06:45 hoặc 07:00 sáng</div>
+            </div>
+            <input type="time" id="notifyTime" class="select-box time-input" value="07:00" />
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button class="btn btn-primary" id="testBrowserNotifyBtn">Gửi thử thông báo ngay</button>
+        </div>
+      </div>
+
+      <!-- Telegram Tab -->
+      <div class="modal-panel hidden" id="panelTelegram">
+        <div class="setting-card">
+          <div class="setting-title">Tự động bắn tin 06:30 sáng &amp; 18:00 tối (miễn phí)</div>
+          <ol class="steps-list">
+            <li>Nhắn <strong>@BotFather</strong> → gõ <code>/newbot</code> để lấy <code>TELEGRAM_BOT_TOKEN</code>, sau đó bấm <strong>Start</strong> bot vừa tạo.</li>
+            <li>Nhắn <strong>@userinfobot</strong> để lấy <code>TELEGRAM_CHAT_ID</code> của bạn.</li>
+            <li>Thêm 2 mã này vào <strong>GitHub → Settings → Secrets → Actions</strong>.</li>
+          </ol>
+        </div>
+
+        <div class="setting-card">
+          <div class="setting-title" style="margin-bottom: 10px;">Thử gửi bản tin mẫu về Telegram ngay</div>
+          <div class="field-stack">
+            <input class="field-input" id="tgTokenInput" type="password" placeholder="Dán TELEGRAM_BOT_TOKEN..." />
+            <input class="field-input" id="tgChatIdInput" type="text" placeholder="Dán TELEGRAM_CHAT_ID..." />
+          </div>
+          <div class="modal-actions" style="margin-top: 12px;">
+            <button class="btn btn-primary" id="testTelegramBtn">Gửi thử về Telegram</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Dữ liệu nhúng sẵn để mở trực tiếp offline không cần server -->
+  <script src="data/latest.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

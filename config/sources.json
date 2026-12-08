@@ -1,0 +1,144 @@
+{
+  "site_title": "Điểm Tin Việt Nam — Chính Trị & Xã Hội",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "max_items_per_feed": 8,
+  "max_total_items": 54,
+  "categories": [
+    {
+      "id": "chinh-tri",
+      "name": "Chính trị – Chính sách",
+      "description": "Hoạt động của lãnh đạo Đảng, Nhà nước, Quốc hội, Chính phủ và chính sách mới"
+    },
+    {
+      "id": "xa-hoi",
+      "name": "Xã hội – Dân sinh",
+      "description": "Đời sống dân sinh, giáo dục, y tế, hạ tầng, giao thông và các vấn đề xã hội nổi bật"
+    },
+    {
+      "id": "phap-luat",
+      "name": "Pháp luật – An ninh",
+      "description": "An ninh trật tự, phổ biến pháp luật, phòng chống tội phạm và cải cách tư pháp"
+    }
+  ],
+  "feeds": [
+    {
+      "source": "Báo Chính phủ",
+      "short": "BCP",
+      "category": "chinh-tri",
+      "url": "https://baochinhphu.vn/chinh-tri.rss",
+      "priority": 1
+    },
+    {
+      "source": "Báo Chính phủ",
+      "short": "BCP",
+      "category": "xa-hoi",
+      "url": "https://baochinhphu.vn/xa-hoi.rss",
+      "priority": 1
+    },
+    {
+      "source": "Báo Nhân Dân",
+      "short": "ND",
+      "category": "chinh-tri",
+      "url": "https://nhandan.vn/rss/chinh-tri.rss",
+      "priority": 1
+    },
+    {
+      "source": "Báo Nhân Dân",
+      "short": "ND",
+      "category": "xa-hoi",
+      "url": "https://nhandan.vn/rss/xa-hoi.rss",
+      "priority": 2
+    },
+    {
+      "source": "Báo Nhân Dân",
+      "short": "ND",
+      "category": "phap-luat",
+      "url": "https://nhandan.vn/rss/phap-luat.rss",
+      "priority": 2
+    },
+    {
+      "source": "VietnamPlus (TTXVN)",
+      "short": "TTXVN",
+      "category": "chinh-tri",
+      "url": "https://www.vietnamplus.vn/rss/chinh-tri-298.rss",
+      "priority": 1
+    },
+    {
+      "source": "VietnamPlus (TTXVN)",
+      "short": "TTXVN",
+      "category": "xa-hoi",
+      "url": "https://www.vietnamplus.vn/rss/xa-hoi-314.rss",
+      "priority": 2
+    },
+    {
+      "source": "VTV News",
+      "short": "VTV",
+      "category": "chinh-tri",
+      "url": "https://vtv.vn/rss/chinh-tri.rss",
+      "priority": 1
+    },
+    {
+      "source": "VTV News",
+      "short": "VTV",
+      "category": "xa-hoi",
+      "url": "https://vtv.vn/rss/xa-hoi.rss",
+      "priority": 2
+    },
+    {
+      "source": "VTV News",
+      "short": "VTV",
+      "category": "phap-luat",
+      "url": "https://vtv.vn/rss/phap-luat.rss",
+      "priority": 2
+    },
+    {
+      "source": "VnExpress",
+      "short": "VNE",
+      "category": "xa-hoi",
+      "url": "https://vnexpress.net/rss/thoi-su.rss",
+      "priority": 2
+    },
+    {
+      "source": "VnExpress",
+      "short": "VNE",
+      "category": "phap-luat",
+      "url": "https://vnexpress.net/rss/phap-luat.rss",
+      "priority": 2
+    },
+    {
+      "source": "Báo Thanh Niên",
+      "short": "TN",
+      "category": "xa-hoi",
+      "url": "https://thanhnien.vn/rss/thoi-su.rss",
+      "priority": 2
+    },
+    {
+      "source": "Báo Tuổi Trẻ",
+      "short": "TT",
+      "category": "xa-hoi",
+      "url": "https://tuoitre.vn/rss/thoi-su.rss",
+      "priority": 2
+    },
+    {
+      "source": "Báo Tuổi Trẻ",
+      "short": "TT",
+      "category": "phap-luat",
+      "url": "https://tuoitre.vn/rss/phap-luat.rss",
+      "priority": 2
+    },
+    {
+      "source": "Báo Dân trí",
+      "short": "DT",
+      "category": "xa-hoi",
+      "url": "https://dantri.com.vn/rss/thoi-su.rss",
+      "priority": 3
+    },
+    {
+      "source": "Báo Công an nhân dân",
+      "short": "CAND",
+      "category": "phap-luat",
+      "url": "https://news.google.com/rss/search?q=site:cand.com.vn&hl=vi&gl=VN&ceid=VN:vi",
+      "priority": 2
+    }
+  ]
+}

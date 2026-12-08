@@ -1,0 +1,41 @@
+name: Cap Nhat Diem Tin Hang Ngay
+
+on:
+  schedule:
+    # 06:30 sáng giờ Việt Nam (UTC+7 -> 23:30 UTC)
+    - cron: "30 23 * * *"
+    # 18:00 tối giờ Việt Nam (UTC+7 -> 11:00 UTC)
+    - cron: "0 11 * * *"
+  # Cho phép bấm chạy thử thủ công bất kỳ lúc nào trong tab Actions
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lay ma nguon du an
+        uses: actions/checkout@v4
+
+      - name: Cai dat Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Thu thap tin RSS, tom tat AI va gui thong bao Telegram
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SITE_URL: ${{ secrets.SITE_URL }}
+        run: python scripts/fetch_news.py
+
+      - name: Luu du lieu moi len GitHub (tu dong cap nhat trang web)
+        run: |
+          git config user.name "vn-news-digest-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/
+          git diff --staged --quiet || git commit -m "Cap nhat diem tin tu dong $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push
