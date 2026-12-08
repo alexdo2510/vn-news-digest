@@ -2,8 +2,8 @@ window.__VN_DIGEST_DATA__ = {
   "site_title": "Điểm Tin Việt Nam — Chính Trị & Xã Hội",
   "date": "2026-12-08",
   "date_label": "08/12/2026",
-  "updated_at": "2026-12-08T23:39:50.466826+07:00",
-  "updated_label": "23:39 ngày 08/12/2026 (GMT+7)",
+  "updated_at": "2026-12-08T23:52:06.048906+07:00",
+  "updated_label": "23:52 ngày 08/12/2026 (GMT+7)",
   "ai_enabled": false,
   "daily_overview": "Cập nhật tự động 54 tin tức mới nhất từ 6 cơ quan báo chí chính thống gồm 18 tin Chính trị – Chính sách, 18 tin Xã hội – Dân sinh và 18 tin Pháp luật – An ninh.",
   "counts": {
@@ -357,12 +357,7 @@ window.__VN_DIGEST_DATA__ = {
       "image": "https://cdn-images.vtv.vn/zoom/600_315/66349b6076cb4dee98746cf1/2026/12/08/chu-tich-quoc-hoi-va-phu-nhan-bat-dau-tham-chinh-thuc-cong-hoa-kazakhstan-1-01072321793514980815127-77951140082785846985531.png",
       "published_at": "2026-12-09T00:56:00+07:00",
       "published_label": "00:56 09/12/2026",
-      "related_sources": [
-        {
-          "source": "Báo Chính phủ",
-          "link": "https://baochinhphu.vn/chu-tich-quoc-hoi-tran-thanh-man-va-phu-nhan-bat-dau-tham-chinh-thuc-cong-hoa-kazakhstan-102261208152255852.htm"
-        }
-      ]
+      "related_sources": []
     },
     {
       "id": "art-018",
@@ -395,8 +390,8 @@ window.__VN_DIGEST_DATA__ = {
       "category": "phap-luat",
       "priority": 2,
       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/bi-can-17967219675021254808751-42-0-1322-2048-crop-17967220393111869542817.jpg",
-      "published_at": "2026-12-08T23:39:48.366865+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:52:04.131433+07:00",
+      "published_label": "23:52 08/12/2026",
       "related_sources": []
     },
     {
@@ -410,8 +405,8 @@ window.__VN_DIGEST_DATA__ = {
       "category": "phap-luat",
       "priority": 2,
       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/6a5e04e6-00b8-4115-8dc2-366b2789c520-17967193781991071888480-283-0-1883-2560-crop-1796722951999726736617.jpeg",
-      "published_at": "2026-12-08T23:39:48.366837+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:52:04.131413+07:00",
+      "published_label": "23:52 08/12/2026",
       "related_sources": []
     },
     {
@@ -425,8 +420,8 @@ window.__VN_DIGEST_DATA__ = {
       "category": "phap-luat",
       "priority": 2,
       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/shark-thuy-4b-17962245177212008923269-436-813-1188-2017-crop-17967280768461148026583.jpg",
-      "published_at": "2026-12-08T23:39:48.366809+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:52:04.131396+07:00",
+      "published_label": "23:52 08/12/2026",
       "related_sources": []
     },
     {
@@ -440,8 +435,8 @@ window.__VN_DIGEST_DATA__ = {
       "category": "phap-luat",
       "priority": 2,
       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/8-12-uy-ban-kiem-tra-thanh-uy-da-nang-1796728135874464404352-0-0-596-954-crop-1796728267749576223053.png",
-      "published_at": "2026-12-08T23:39:48.366771+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:52:04.131373+07:00",
+      "published_label": "23:52 08/12/2026",
       "related_sources": []
     },
     {
@@ -455,8 +450,8 @@ window.__VN_DIGEST_DATA__ = {
       "category": "phap-luat",
       "priority": 2,
       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/93201397716351390119937817525973145213872847n-179672915622388926304-72-352-986-1814-crop-1796731823395422993180.jpg",
-      "published_at": "2026-12-08T23:39:48.366735+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:52:04.131352+07:00",
+      "published_label": "23:52 08/12/2026",
       "related_sources": [
         {
           "source": "Báo Thanh Niên",
@@ -475,8 +470,8 @@ window.__VN_DIGEST_DATA__ = {
       "category": "phap-luat",
       "priority": 2,
       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/luu-tru-1796729089872817361022-152-26-494-572-crop-1796731937085444165269.jpg",
-      "published_at": "2026-12-08T23:39:48.366702+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:52:04.131332+07:00",
+      "published_label": "23:52 08/12/2026",
       "related_sources": [
         {
           "source": "Báo Thanh Niên",
@@ -495,8 +490,8 @@ window.__VN_DIGEST_DATA__ = {
       "category": "phap-luat",
       "priority": 2,
       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/cuu-chu-tich-mai-van-tinh-1796735025142395485604-0-86-623-1083-crop-17967350741901935194023.jpeg",
-      "published_at": "2026-12-08T23:39:48.366660+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:52:04.131309+07:00",
+      "published_label": "23:52 08/12/2026",
       "related_sources": []
     },
     {
@@ -510,8 +505,8 @@ window.__VN_DIGEST_DATA__ = {
       "category": "phap-luat",
       "priority": 2,
       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/edit-8-12-nguoi-phu-nu-cam-dau-duong-day-cho-vay-nang-lai-o-da-nang-co-ca-sung-1-1796726523897837193880-259-59-762-863-crop-1796742990993978401071.jpeg",
-      "published_at": "2026-12-08T23:39:48.366566+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:52:04.131243+07:00",
+      "published_label": "23:52 08/12/2026",
       "related_sources": []
     },
     {
@@ -525,8 +520,8 @@ window.__VN_DIGEST_DATA__ = {
       "category": "xa-hoi",
       "priority": 2,
       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/edit-edit-1796628638374823854202625478689282385420262547868921eeeceedb77a93f9e7ce66f2d6871a0f-17967277068211104450859-124-0-615-785-crop-1796733004961449833879.jpeg",
-      "published_at": "2026-12-08T23:39:47.699112+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:52:03.466195+07:00",
+      "published_label": "23:52 08/12/2026",
       "related_sources": []
     },
     {
@@ -540,8 +535,8 @@ window.__VN_DIGEST_DATA__ = {
       "category": "xa-hoi",
       "priority": 2,
       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/liencang12-17967281518981090713140-78-0-1678-2560-crop-1796728746643385549115.jpg",
-      "published_at": "2026-12-08T23:39:47.699076+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:52:03.466171+07:00",
+      "published_label": "23:52 08/12/2026",
       "related_sources": []
     },
     {
@@ -555,8 +550,8 @@ window.__VN_DIGEST_DATA__ = {
       "category": "xa-hoi",
       "priority": 2,
       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/qdthuecoso1439-17967300237491844672479-344-0-5504-8256-crop-1796730892645938484030.jpg",
-      "published_at": "2026-12-08T23:39:47.699039+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:52:03.466146+07:00",
+      "published_label": "23:52 08/12/2026",
       "related_sources": []
     },
     {
@@ -570,8 +565,8 @@ window.__VN_DIGEST_DATA__ = {
       "category": "xa-hoi",
       "priority": 2,
       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/10-17967305774691289558891-272-0-1698-2282-crop-17967323005281124667803.jpg",
-      "published_at": "2026-12-08T23:39:47.699004+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:52:03.466124+07:00",
+      "published_label": "23:52 08/12/2026",
       "related_sources": []
     },
     {
@@ -585,8 +580,8 @@ window.__VN_DIGEST_DATA__ = {
       "category": "xa-hoi",
       "priority": 2,
       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/20261207-apec-2027-14-17967394408861195481531-133-432-1394-2448-crop-1796743069262225788962.jpg",
-      "published_at": "2026-12-08T23:39:47.698895+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:52:03.466030+07:00",
+      "published_label": "23:52 08/12/2026",
       "related_sources": []
     },
     {
@@ -600,8 +595,8 @@ window.__VN_DIGEST_DATA__ = {
       "category": "xa-hoi",
       "priority": 1,
       "image": "https://tl.cdnchinhphu.vn/344445545208135680/2026/12/8/88-1796705400061697320231-77-0-1327-2000-crop-1796705475941794586839.jpg",
-      "published_at": "2026-12-08T23:39:32.683483+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:51:53.823424+07:00",
+      "published_label": "23:51 08/12/2026",
       "related_sources": []
     },
     {
@@ -615,8 +610,8 @@ window.__VN_DIGEST_DATA__ = {
       "category": "xa-hoi",
       "priority": 1,
       "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/8/ttcp-17967037787001308375590-34-0-520-777-crop-17967037901601465149586.jpg",
-      "published_at": "2026-12-08T23:39:32.683447+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:51:53.823399+07:00",
+      "published_label": "23:51 08/12/2026",
       "related_sources": []
     },
     {
@@ -630,8 +625,8 @@ window.__VN_DIGEST_DATA__ = {
       "category": "xa-hoi",
       "priority": 1,
       "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/8/17967057608558864885603860940726g1403878150295130827h-1796709795935176137216-0-0-1250-2000-crop-17967106195691974824591.jpg",
-      "published_at": "2026-12-08T23:39:32.683414+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:51:53.823376+07:00",
+      "published_label": "23:51 08/12/2026",
       "related_sources": []
     },
     {
@@ -645,8 +640,8 @@ window.__VN_DIGEST_DATA__ = {
       "category": "xa-hoi",
       "priority": 1,
       "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/8/hien-mau-1796711325445609338225-0-0-1125-1800-crop-1796711460713997027127.jpg",
-      "published_at": "2026-12-08T23:39:32.683380+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:51:53.823354+07:00",
+      "published_label": "23:51 08/12/2026",
       "related_sources": []
     },
     {
@@ -660,27 +655,12 @@ window.__VN_DIGEST_DATA__ = {
       "category": "xa-hoi",
       "priority": 1,
       "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/8/hoi-truong-17967108044581234168330-35-0-1264-1966-crop-17967117612951856229948.jpg",
-      "published_at": "2026-12-08T23:39:32.683352+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:51:53.823336+07:00",
+      "published_label": "23:51 08/12/2026",
       "related_sources": []
     },
     {
       "id": "art-037",
-      "title": "Tổng thống Tajikistan tưởng niệm Anh hùng liệt sĩ và vào Lăng viếng Chủ tịch Hồ Chí Minh",
-      "summary": "(Chinhphu.vn) - Sáng 8/12, Tổng thống Cộng hòa Tajikistan Emomali Rahmon đến đặt vòng hoa tại Đài tưởng niệm các Anh hùng liệt sĩ trên đường Bắc Sơn; đặt vòng hoa và vào Lăng viếng Chủ tịch Hồ Chí Minh.",
-      "bullets": [],
-      "link": "https://baochinhphu.vn/tong-thong-tajikistan-tuong-niem-anh-hung-liet-si-va-vao-lang-vieng-chu-tich-ho-chi-minh-102261208143825933.htm",
-      "source": "Báo Chính phủ",
-      "short": "BCP",
-      "category": "chinh-tri",
-      "priority": 1,
-      "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/8/179671529567422207519155175002177735291393725310641n-17967154628241780027953-0-0-600-960-crop-1796715466635999243463.jpg",
-      "published_at": "2026-12-08T23:39:31.376041+07:00",
-      "published_label": "23:39 08/12/2026",
-      "related_sources": []
-    },
-    {
-      "id": "art-038",
       "title": "Phó Thủ tướng LB Nga Dmitry Chernyshenko thăm chính thức Việt Nam, đồng chủ trì Khóa họp lần thứ 26 Ủy ban liên Chính phủ Việt Nam-Nga",
       "summary": "(Chinhphu.vn) - Nhận lời mời của Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc, Phó Thủ tướng Chính phủ Liên bang Nga Dmitry Chernyshenko sẽ thăm chính thức Việt Nam và đồng chủ trì Khóa họp lần thứ 26 Ủy ban liên Chính phủ Việt Nam-Nga về hợp tác kinh tế-thương mại và khoa...",
       "bullets": [],
@@ -690,12 +670,12 @@ window.__VN_DIGEST_DATA__ = {
       "category": "chinh-tri",
       "priority": 1,
       "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/8/52563d55d7f557ab0ee4-17967209538931306287724-37-0-581-870-crop-1796721038095370811740.jpg",
-      "published_at": "2026-12-08T23:39:31.375952+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:51:53.070433+07:00",
+      "published_label": "23:51 08/12/2026",
       "related_sources": []
     },
     {
-      "id": "art-039",
+      "id": "art-038",
       "title": "Chủ tịch Quốc hội Trần Thanh Mẫn thăm Đại sứ quán và gặp mặt cộng đồng người Việt Nam tại Kazakhstan",
       "summary": "(Chinhphu.vn) - Chiều 8/12, giờ địa phương, tại thủ đô Astana, trong khuôn khổ chuyến thăm chính thức Kazakhstan, Chủ tịch Quốc hội Trần Thanh Mẫn và Phu nhân Nguyễn Thị Thanh Nga cùng Đoàn đại biểu cấp cao Việt Nam đã đến thăm cán bộ, nhân viên Đại sứ quán và gặp mặt cộng đồn...",
       "bullets": [],
@@ -705,8 +685,8 @@ window.__VN_DIGEST_DATA__ = {
       "category": "chinh-tri",
       "priority": 1,
       "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/8/avatar1796741478842-17967414793911410604505.jpeg",
-      "published_at": "2026-12-08T23:39:31.375769+07:00",
-      "published_label": "23:39 08/12/2026",
+      "published_at": "2026-12-08T23:51:53.070299+07:00",
+      "published_label": "23:51 08/12/2026",
       "related_sources": [
         {
           "source": "Báo Dân trí",
@@ -719,7 +699,51 @@ window.__VN_DIGEST_DATA__ = {
       ]
     },
     {
+      "id": "art-039",
+      "title": "Chủ tịch Quốc hội Trần Thanh Mẫn hội đàm với Chủ tịch Quốc hội Kazakhstan",
+      "summary": "(Chinhphu.vn) - Chiều 8/12 theo giờ địa phương, tại thủ đô Astana, Chủ tịch Quốc hội Kazakhstan Aibek Dadebay chủ trì lễ đón trọng thể Chủ tịch Quốc hội Trần Thanh Mẫn và Đoàn đại biểu cấp cao Việt Nam thăm chính thức Cộng hòa Kazakhstan. Ngay sau lễ đón, hai Chủ tịch Quốc hội...",
+      "bullets": [],
+      "link": "https://baochinhphu.vn/chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-quoc-hoi-kazakhstan-102261208232204138.htm",
+      "source": "Báo Chính phủ",
+      "short": "BCP",
+      "category": "chinh-tri",
+      "priority": 1,
+      "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/8/ctqh-hoi-dam2-17967469003901763140194-63-0-1313-2000-crop-17967469056501821506809.jpg",
+      "published_at": "2026-12-08T23:51:53.070234+07:00",
+      "published_label": "23:51 08/12/2026",
+      "related_sources": [
+        {
+          "source": "VietnamPlus (TTXVN)",
+          "link": "https://www.vietnamplus.vn/chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-quoc-hoi-kazakhstan-post1153317.vnp"
+        }
+      ]
+    },
+    {
       "id": "art-040",
+      "title": "Thủ tướng Cộng hòa Czech kết thúc tốt đẹp chuyến thăm chính thức Việt Nam",
+      "summary": "(Chinhphu.vn) - Tối 8/12, Thủ tướng Cộng hòa Czech Andrej Babis đã rời Thành phố Hồ Chí Minh, kết thúc tốt đẹp chuyến thăm chính thức Việt Nam, theo lời mời của Thủ tướng Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam Lê Minh Hưng.",
+      "bullets": [],
+      "link": "https://baochinhphu.vn/thu-tuong-cong-hoa-czech-ket-thuc-tot-dep-chuyen-tham-chinh-thuc-viet-nam-102261208233145669.htm",
+      "source": "Báo Chính phủ",
+      "short": "BCP",
+      "category": "chinh-tri",
+      "priority": 1,
+      "image": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/8/edit-bac19094-1796615594116526115077-1796747414983684351733-32-0-518-777-crop-17967474880361155655908.png",
+      "published_at": "2026-12-08T23:51:53.070159+07:00",
+      "published_label": "23:51 08/12/2026",
+      "related_sources": [
+        {
+          "source": "Báo Nhân Dân",
+          "link": "https://nhandan.vn/thu-tuong-cong-hoa-sec-ket-thuc-tot-dep-chuyen-tham-chinh-thuc-viet-nam-post1008670.html"
+        },
+        {
+          "source": "VietnamPlus (TTXVN)",
+          "link": "https://www.vietnamplus.vn/thu-tuong-cong-hoa-sec-ket-thuc-tot-dep-chuyen-tham-chinh-thuc-viet-nam-post1153319.vnp"
+        }
+      ]
+    },
+    {
+      "id": "art-041",
       "title": "[Video] Làm sâu sắc hơn quan hệ đối tác chiến lược Việt Nam-Slovakia",
       "summary": "Chiều 8/12, tại Hà Nội, Tổng Bí thư, Chủ tịch nước Tô Lâm đã tiếp Phó Thủ tướng, Bộ trưởng Quốc phòng Slovakia Robert Kaliňák nhân dịp sang Việt Nam tham dự Triển lãm Quốc phòng quốc tế 2026. [Video] Thủ tướng Lê Minh Hưng: Phát huy trí tuệ, nguồn lực của hơn 6,5 triệu kiều bà...",
       "bullets": [],
@@ -734,7 +758,7 @@ window.__VN_DIGEST_DATA__ = {
       "related_sources": []
     },
     {
-      "id": "art-041",
+      "id": "art-042",
       "title": "[Video] Tổng Bí thư, Chủ tịch nước Tô Lâm: Việt Nam mãi mãi là mái nhà chung của cả dân tộc, của những người mang dòng máu Lạc-Hồng",
       "summary": "Ngày 8/12, tại Hà Nội, Bộ Ngoại giao tổ chức Hội nghị Người Việt Nam ở nước ngoài toàn thế giới lần thứ 5 với chủ đề “Cộng đồng người Việt Nam ở nước ngoài góp phần nâng cao sức mạnh tổng hợp quốc gia”. Tổng Bí thư, Chủ tịch nước Tô Lâm dự và phát biểu. [Video] Thời sự 24h ngà...",
       "bullets": [],
@@ -749,7 +773,7 @@ window.__VN_DIGEST_DATA__ = {
       "related_sources": []
     },
     {
-      "id": "art-042",
+      "id": "art-043",
       "title": "Khởi động dự án “Thúc đẩy chuyển đổi công trình xây dựng phát thải carbon thấp tại Việt Nam”",
       "summary": "Trong bối cảnh toàn cầu đang tăng tốc hiện thực hóa các cam kết sau Hội nghị lần thứ 31 Các bên tham gia Công ước khung của Liên hợp quốc về Biến đổi Khí hậu, Việt Nam tiếp tục khẳng định quyết tâm hướng tới mục tiêu phát thải ròng bằng 0 (Net Zero) vào năm 2050. Ngành xây dựn...",
       "bullets": [],
@@ -761,21 +785,6 @@ window.__VN_DIGEST_DATA__ = {
       "image": "https://cdn.nhandan.vn/images/xrG_57Y26N70ojGAzQoK5_Iptrs8W9DFMlI-5UN-ae4q0O1Tda-3HK-FhdgmLsjNm9QiBv7CrHy-DAe9DOZ2ZQ7-WQpmME9TMvS_MWZ5BCm3VBjQlxtw5HBovrhZMu65aFjEwNNxZurhqXkl8MkhPUzQMTwNb0JfVgR6XjAEphg/1796733715199-1503704089094041267-1272747368693947588-43b5eacab5077e1e13e2ef76131c4d2f.jpg.avif",
       "published_at": "2026-12-08T23:21:59+07:00",
       "published_label": "23:21 08/12/2026",
-      "related_sources": []
-    },
-    {
-      "id": "art-043",
-      "title": "Thủ tướng Cộng hòa Séc kết thúc tốt đẹp chuyến thăm chính thức Việt Nam",
-      "summary": "Thủ tướng Cộng hòa Séc Andrej Babis kết thúc chuyến thăm Việt Nam với nhiều thỏa thuận mới, thúc đẩy quan hệ Đối tác chiến lược và hợp tác thương mại, đầu tư song phương. Mở rộng cơ hội hợp tác thiết thực giữa Việt Nam và Cộng hòa Séc Thủ tướng Cộng hòa Séc Andrej Babis thăm v...",
-      "bullets": [],
-      "link": "https://www.vietnamplus.vn/thu-tuong-cong-hoa-sec-ket-thuc-tot-dep-chuyen-tham-chinh-thuc-viet-nam-post1153319.vnp",
-      "source": "VietnamPlus (TTXVN)",
-      "short": "TTXVN",
-      "category": "chinh-tri",
-      "priority": 1,
-      "image": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6jhsgJeZNGYSCQBUX5SCB6bY0gaGg6luUUWczK7MuQkc6nVeboGIMQwq0nlZEW1L7MMiLLz8Fs7X8GoznBoIp8jPoMacn8jDOuCzpxOYjNQrDAdgfhWScheO6FpsnVhKuA/ttxvn_le-don-thu-tuong-cong-hoa-sec-andrej-babis-tham-chinh-thuc-viet-nam-9203481-1.jpg.avif",
-      "published_at": "2026-12-08T23:18:58+07:00",
-      "published_label": "23:18 08/12/2026",
       "related_sources": []
     },
     {
@@ -833,7 +842,7 @@ window.__VN_DIGEST_DATA__ = {
       "short": "VNE",
       "category": "phap-luat",
       "priority": 2,
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/1-1796730103-1351-1796730180.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=dK9Jjp-A1YIuVJ8zP-jTUQ",
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/08/1-1796730103-1351-1796730180.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=dK9Jjp-A1YIuVJ8zP-jTUQ",
       "published_at": "2026-12-08T19:41:34+07:00",
       "published_label": "19:41 08/12/2026",
       "related_sources": []
@@ -848,7 +857,7 @@ window.__VN_DIGEST_DATA__ = {
       "short": "VNE",
       "category": "phap-luat",
       "priority": 2,
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/wm1-wm1-9427c6d83944b91ae0556-1796-3520-1311-1796721926.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=odpWf-Q3OvIVG3Qo6EdPzw",
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/08/wm1-wm1-9427c6d83944b91ae0556-1796-3520-1311-1796721926.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=odpWf-Q3OvIVG3Qo6EdPzw",
       "published_at": "2026-12-08T17:12:57+07:00",
       "published_label": "17:12 08/12/2026",
       "related_sources": []
@@ -863,7 +872,7 @@ window.__VN_DIGEST_DATA__ = {
       "short": "VNE",
       "category": "phap-luat",
       "priority": 2,
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/2aOboRI3Q9LxjnSf8ud0wcOJbWglqJ-9991-8416-1796718131.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Pk-_rQBk8RJwyn6AhznI7w",
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/08/2aOboRI3Q9LxjnSf8ud0wcOJbWglqJ-9991-8416-1796718131.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Pk-_rQBk8RJwyn6AhznI7w",
       "published_at": "2026-12-08T16:16:01+07:00",
       "published_label": "16:16 08/12/2026",
       "related_sources": []
@@ -878,7 +887,7 @@ window.__VN_DIGEST_DATA__ = {
       "short": "VNE",
       "category": "phap-luat",
       "priority": 2,
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/1-jpeg-1796720267-4621-1796720327.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nSryInxb3S6bt1HxBDZW2g",
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/08/1-jpeg-1796720267-4621-1796720327.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nSryInxb3S6bt1HxBDZW2g",
       "published_at": "2026-12-08T16:07:12+07:00",
       "published_label": "16:07 08/12/2026",
       "related_sources": []
@@ -908,7 +917,7 @@ window.__VN_DIGEST_DATA__ = {
       "short": "VNE",
       "category": "phap-luat",
       "priority": 2,
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/2aobori2yawoygs16zq3tvhbyiypxv-6427-8196-1796714816.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=z9CHjHMEACCuCjVuOwkkTA",
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/08/2aobori2yawoygs16zq3tvhbyiypxv-6427-8196-1796714816.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=z9CHjHMEACCuCjVuOwkkTA",
       "published_at": "2026-12-08T15:11:34+07:00",
       "published_label": "15:11 08/12/2026",
       "related_sources": []
@@ -923,7 +932,7 @@ window.__VN_DIGEST_DATA__ = {
       "short": "VNE",
       "category": "phap-luat",
       "priority": 2,
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/6ace1072d5de1af8723843a5-17967-5211-9667-1796705386.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=q_rKu6Tx3MMZsrJFLvZxOA",
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/08/6ace1072d5de1af8723843a5-17967-5211-9667-1796705386.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=q_rKu6Tx3MMZsrJFLvZxOA",
       "published_at": "2026-12-08T14:10:38+07:00",
       "published_label": "14:10 08/12/2026",
       "related_sources": []
@@ -938,7 +947,7 @@ window.__VN_DIGEST_DATA__ = {
       "short": "VNE",
       "category": "phap-luat",
       "priority": 2,
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/phuctham-1796707000-3959-1796707088.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=7D4eVlog83nGpVd4dh9wIQ",
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/08/phuctham-1796707000-3959-1796707088.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=7D4eVlog83nGpVd4dh9wIQ",
       "published_at": "2026-12-08T13:22:17+07:00",
       "published_label": "13:22 08/12/2026",
       "related_sources": []
